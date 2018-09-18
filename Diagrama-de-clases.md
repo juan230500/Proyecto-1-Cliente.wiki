@@ -1,1 +1,1 @@
-![Diagrama de clases](https://ibb.co/b1XLzz)
+![Diagram ](https://github.com/juan230500/Proyecto-1-Cliente/blob/master/Diagrama%20de%20clases.png)

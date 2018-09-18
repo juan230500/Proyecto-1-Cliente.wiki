@@ -1,1 +1,1 @@
-[lll]([DiGrama](https://ibb.co/b1XLzz))
+![Diagrama de clases](https://ibb.co/b1XLzz)

@@ -1,14 +1,14 @@
 # Sahid:
-* Historia de Usuario1
-* Historia de Usuario2
-* Historia de Uusuario5
+* Historia de Usuario 1
+* Historia de Usuario 2
+* Historia de Usuario 5
 # Juan Pablo:
-* Historia de Usuario2
-* Historia de Usuario6
-# Thomas:
-* Historia de Usuario2
-* Historia de Usuario3
-* Historia de Usuario4
+* Historia de Usuario 2
+* Historia de Usuario 6
+# Tomás:
+* Historia de Usuario 2
+* Historia de Usuario 3
+* Historia de Usuario 4
 
 
 

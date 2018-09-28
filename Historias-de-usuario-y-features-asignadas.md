@@ -39,5 +39,3 @@ Features según historia de usuario 5:
 Features según historia de usuario 6:
 * Cola para el juego en línea.
 ***
-## Distribución de historias de usuario por criticalidad
-

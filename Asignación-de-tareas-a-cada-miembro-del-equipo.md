@@ -1,1 +1,1 @@
-![Distribución de tareas](https://github.com/juan230500/Proyecto-1-Cliente/blob/master/Distribución de tareas.jpg)
+![Distribución de tareas](https://github.com/juan230500/Proyecto-1-Cliente/blob/master/Distribución%20de%20tareas.jpg)

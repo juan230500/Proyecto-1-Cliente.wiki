@@ -1,5 +1,3 @@
-# Proyecto 1
-
 ## Historias de usuario y features asignadas
 ### Historias de usuario
 

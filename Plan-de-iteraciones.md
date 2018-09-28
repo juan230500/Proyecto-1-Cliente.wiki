@@ -1,5 +1,5 @@
-## Plan de iteraciones
-Primer encabezado | Segundo encabezado
------------- | -------------
-Contenido de la celda 1 | Contenido de la celda 2
-Contenido en la primera columna | Contenido en la segunda columna
+------------- | Historias de usuario| 
+------------- | -------------  |
+Primera iteración |   2 y 4    |
+Segunda iteración |    3 y 6  | 
+Tercera iteración | 1 y 5  |

@@ -1,4 +1,4 @@
-------------- | Historias de usuario| 
+Iteraciones | Historias de usuario| 
 ------------- | -------------  |
 Primera iteración |   2 y 4    |
 Segunda iteración |    3 y 6  | 

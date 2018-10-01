@@ -12,7 +12,7 @@ Tareas:
 Tareas:
 * Vincular un nombre de jugador con cada usuario del juego.
 ---
-**3. Yo como usuario quiero guardar mi puntaje asociándolo a mi nombre para ver mi desempeño. **
+**3. Yo como usuario quiero guardar mi puntaje asociándolo a mi nombre para ver mi desempeño.**
 
 Tareas:
 * Almacenar el puntaje de un jugador con su nombre asociado.

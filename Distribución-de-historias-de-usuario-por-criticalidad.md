@@ -1,1 +1,1 @@
-etc
+![](https://github.com/juan230500/Proyecto-1-Cliente/blob/master/Distribucion%20de%20user%20stories%20por%20criticalidad.png)

@@ -19,7 +19,7 @@
 * Almacenar el puntaje de un jugador con su nombre asociado (2 horas).
 * Crear un servidor que administre la ejecución y la lógica del juego (10 horas).
 * Establecer comunicación entre el programa cliente y el servidor (10 horas).
-* Establecer un sistema de puntaje que varíe según la cantidad de segmentos de cada figura formada (2 horas).
+* Establecer un sistema de puntaje que varíe según la cantidad de segmentos de cada figura formada y su forma (2 horas).
 * Administrar el flujo de jugadores (5 horas).
 ---
 # Juan Pablo (45 horas)

@@ -10,7 +10,7 @@
 
 5. Yo como usuario quisiera poder unir puntos en un tablero para hacer figuras geométricas cerradas.
 
-6. Yo como jugador me gustaría poder tener puntajes diferentes por cada figura, de tal forma que sean proporcionales a los segmentos utilizados.
+6. Yo como jugador me gustaría poder tener puntajes diferentes por cada figura, de tal forma que sean proporcionales a los segmentos utilizados y a la forma de la figura.
 
 7. Yo como usuario me gustaría que el juego bloquee los puntos encerrados por figuras para que nadie pueda hacer segmentos dentro de mis figuras.
 
@@ -36,7 +36,7 @@ Features según historia de usuario 5:
 * Conectar puntos en un tablero.
 
 Features según historia de usuario 6:
-* Puntajes por cantidad segmentos.
+* Puntajes por cantidad segmentos y forma.
 
 Features según historia de usuario 7:
 * Bloquear puntos encerrados por figuras.

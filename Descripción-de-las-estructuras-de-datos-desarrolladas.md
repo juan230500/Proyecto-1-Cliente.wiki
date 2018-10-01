@@ -13,4 +13,5 @@ posibles caminos.
 ---
 ### Cola
 Se utiliza para controlar el flujo de jugadores mediante el almacenamiento de la IP de los clientes.
+
 ---

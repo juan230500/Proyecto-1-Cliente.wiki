@@ -1,6 +1,6 @@
 ### Historias de usuario
 
-1. Yo como usuario me gustaría acceder al juego por medio de una pantalla de presentación.
+1. Yo como usuario me gustaría acceder al juego por medio de una pantalla de inicio.
 
 2. Yo como usuario quiero registrarme con mi nombre de jugador para poder guardar puntajes.
 

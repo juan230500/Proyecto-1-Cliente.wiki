@@ -1,5 +1,5 @@
 Iteraciones | Historias de usuario| 
 ------------- | -------------  |
-Primera iteración |   2 y 4    |
-Segunda iteración |    3 y 6  | 
-Tercera iteración | 1 y 5  |
+Primera iteración |   5,7 y 4    |
+Segunda iteración |    8, 6 y 2  | 
+Tercera iteración | 9, 3 y 1  |

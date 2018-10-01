@@ -8,6 +8,7 @@
 * Manejar, mediante un sistema de turnos, el flujo de jugadas (12 horas).
 * Creación de programa cliente que conecte la pantalla de juego y el servidor (12 horas).
 * Crear una pantalla de juego muestre el desarrollo de la partida (8 horas).
+* Agregar los puntos obtenidos al puntaje del jugador correspondiente (1 hora).
 * Crear un tablero, mediante una malla de puntos, en la pantalla de juego (4 horas).
 * Habilitar la unión de puntos en el tablero (6 horas).
 * Colorear las figuras geométricas identificadas (4 horas).

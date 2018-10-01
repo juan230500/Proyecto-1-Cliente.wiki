@@ -1,4 +1,4 @@
-# Sahid
+# Sahid (49 horas)
 ---
 * Crear una pantalla de inicio (2 horas).
 * Comunicación entre pantalla de inicio y el servidor (4 horas).
@@ -13,7 +13,7 @@
 * Colorear las figuras geométricas identificadas (4 horas).
 * Utilizar un color distinto para cada jugador (1 hora).
 ---
-# Tomás
+# Tomás (43 horas)
 ---
 * Almacenar el puntaje de un jugador con su nombre asociado (2 horas).
 * Crear un servidor que administre la ejecución y la lógica del juego (10 horas).
@@ -22,7 +22,7 @@
 * Crear una cola de jugadores (2 horas).
 * Administrar el flujo de jugadores (5 horas).
 ---
-# Juan Pablo
+# Juan Pablo (43 horas)
 ---
 * Identificar figuras geométricas cerradas (20 horas).
 * Identificar la cantidad de segmentos que forman una figura (3 horas).

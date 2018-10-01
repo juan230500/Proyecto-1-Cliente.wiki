@@ -25,3 +25,5 @@ Tercera iteración | 9, 3 y 1  |
 9. Yo como usuario quisiera esperar mi turno si hay gente jugando para que el orden de juego sea justo.
 ---
 # Plan de iteraciones según features
+
+---

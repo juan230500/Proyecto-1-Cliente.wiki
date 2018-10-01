@@ -18,7 +18,7 @@ Tercera iteración | 9, 3 y 1  |
 
 6. Yo como jugador me gustaría poder tener puntajes diferentes por cada figura, de tal forma que sean proporcionales a los segmentos utilizados y a la forma de la figura.
 
-7. Yo como usuario me gustaría que el juego bloquee los puntos encerrados por figuras para que nadie pueda hacer segmentos dentro de mis figuras.
+7. Yo como usuario me gustaría que el juego bloquee los puntos encerrados por figuras para que nadie pueda hacer segmentos dentro de las figuras realizadas.
 
 8. Yo como usuario quiero que el juego coloree las figuras para visualizarlas.
 

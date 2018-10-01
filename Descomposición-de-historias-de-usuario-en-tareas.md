@@ -39,7 +39,7 @@ Tareas:
 Tareas:
 * Identificar la cantidad de segmentos que forman una figura (3 horas).
 * Identificar la forma de la figura (8 horas).
-* Establecer un sistema de puntaje que varíe según la cantidad de segmentos de cada figura formada (2 horas).
+* Establecer un sistema de puntaje que varíe según la cantidad de segmentos de cada figura formada y su forma (2 horas).
 * Agregar los puntos obtenidos al puntaje del jugador correspondiente (1 hora).
 ---
 **7. Yo como usuario me gustaría que el juego bloquee los puntos encerrados por figuras para que nadie pueda hacer segmentos dentro de las figuras realizadas (12 horas).**

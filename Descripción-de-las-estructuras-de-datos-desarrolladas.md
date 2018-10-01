@@ -9,6 +9,7 @@ Clase Jugador: lista de líneas que le pertenecen.
 
 Además, se utiliza como variable temporal en el método recorrido para guardar puntos de 
 posibles caminos.
+
 ---
 ### Cola
 Se utiliza para controlar el flujo de jugadores mediante el almacenamiento de la IP de los clientes.

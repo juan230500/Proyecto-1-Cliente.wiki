@@ -47,3 +47,5 @@ Features según historia de usuario 8:
 Features según historia de usuario 6:
 * Cola para los jugadores.
 ***
++++
+---

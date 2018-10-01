@@ -13,20 +13,20 @@
 * Colorear las figuras geométricas identificadas (4 horas).
 * Utilizar un color distinto para cada jugador (1 hora).
 ---
-# Tomás (43 horas)
+# Tomás (41 horas)
 ---
 * Almacenar el puntaje de un jugador con su nombre asociado (2 horas).
 * Crear un servidor que administre la ejecución y la lógica del juego (10 horas).
 * Establecer comunicación entre el programa cliente y el servidor (10 horas).
 * Establecer un sistema de puntaje que varíe según la cantidad de segmentos de cada figura formada (2 horas).
-* Crear una cola de jugadores (2 horas).
 * Administrar el flujo de jugadores (5 horas).
 ---
-# Juan Pablo (43 horas)
+# Juan Pablo (45 horas)
 ---
 * Identificar figuras geométricas cerradas (20 horas).
 * Identificar la cantidad de segmentos que forman una figura (3 horas).
 * Identificar la forma de la figura (8 horas).
 * Identificar puntos encerrados por figuras (10 horas).
 * Bloquear las conexiones de segmentos que involucren puntos encerrados por figuras (2 horas).
+* Crear una cola de jugadores (2 horas).
 ---

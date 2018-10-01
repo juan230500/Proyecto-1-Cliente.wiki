@@ -23,7 +23,7 @@ Tareas:
 Tareas:
 * Manejar, mediante un sistema de turnos, el flujo de jugadas.
 * Crear un servidor que administre la ejecución y la lógica del juego.
-*Creación de programa cliente que conecte la pantalla de juego y el servidor.
+* Creación de programa cliente que conecte la pantalla de juego y el servidor.
 * Establecer comunicación entre el programa cliente y el servidor.
 * Crear una pantalla de juego muestre el desarrollo de la partida.
 ---
